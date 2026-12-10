@@ -42,6 +42,7 @@ tags:
 { text: '【隨四師兄行商】' },
 { text: '【崆峒爭奪戰】' },
 { text: '【離開唐門】' },
+{ text: '【背叛唐門】' },
 { text: '【戰死】' },
 { text: '【遣散唐門】' },
 { text: '【唐門覆滅】' },
@@ -100,9 +101,9 @@ tags:
 <EndIcon no="4">唐門叛徒</EndIcon>
 </td>
 <td>
-<span style="color: Gray;">【離開唐門】</span><br>
-完成「偷懶怪」系列事件。<br>
-<MarkdownWrapper>[破廟密謀](/event/simple/2-08-2-破廟密謀)</MarkdownWrapper>事件中，選擇攻打唐門獲勝。<br>
+<span style="color: #CD853F;">【背叛唐門】</span>
+<span style="color: #FF1493;">【破廟線】</span><br>
+背棄了師徒情分，就此離開唐門。
 </td>
 </tr>
 <tr>
@@ -114,7 +115,7 @@ tags:
 </td>
 <td>
 <span style="color: #FF1493;">【結緣？】</span><br>
-Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪火。
+序章選擇無藥可救的故事，唐門滅門前夕選擇跟普通女弟子下山延續唐門薪火。
 </td>
 </tr>
 <tr>
@@ -137,8 +138,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 </td>
 <td>
 <span style="color: #B0DCD5;">【葉雲裳】</span><br>
-南宮壽宴拒絕陪大師兄說相聲，並衝動逃離一切。<br>
-<MarkdownWrapper>[「雲裳結緣」](/event/simple/3-05-1-雲裳結緣)</MarkdownWrapper>子事件<MarkdownWrapper>[「山道之戰」](/event/simple/3-05-1-山道之戰)</MarkdownWrapper>中打贏鐵冠道人。
+遠離所有人，最後孤身死去。
 </td>
 </tr>
 <tr>
@@ -149,7 +149,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 <EndIcon no="8">被煮的狗</EndIcon>
 </td>
 <td>
-<span style="color: Gray;">【離開唐門】</span><br>
+<span style="color: #CD853F;">【背叛唐門】</span><br>
 廣州唐門襲擊唐門時，選擇背叛唐門。
 </td>
 </tr>
@@ -165,7 +165,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 <span style="color: #FF2D51;">【虞小梅】</span>
 <span style="color: #70AA39;">【郁竹】</span>
 <span style="color: #FF1493;">【結緣？】</span><br>
-在治療大師兄時被虞小梅威脅中途收功，後被虞小梅軟禁世外桃源，不敢跟郁竹告白僅能成為鄰居，在世外桃源度過餘生。
+被虞小梅軟禁世外桃源，不敢跟郁竹告白僅能成為鄰居，在世外桃源度過餘生。
 </td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 <span style="color: #FF2D51;">【虞小梅】</span>
 <span style="color: #70AA39;">【郁竹】</span>
 <span style="color: #FF1493;">【結緣？】</span><br>
-在治療大師兄時被虞小梅威脅中途收功，後被虞小梅軟禁世外桃源，跟郁竹結為夫妻，在世外桃源共度一生。
+被虞小梅軟禁世外桃源，跟郁竹結為夫妻，在世外桃源共度一生。
 </td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 <td>
 <span style="color: #B22222;">【小梅綁架】</span>
 <span style="color: #FF2D51;">【虞小梅】</span><br>
-在治療大師兄時被虞小梅威脅中途收功，後被虞小梅軟禁世外桃源，一生只想著再次回到唐門。
+被虞小梅軟禁世外桃源，一生只想著再次回到唐門。
 </td>
 </tr>
 <tr>
@@ -303,8 +303,9 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 <EndIcon no="20">入無窮之門，遊無極之野</EndIcon>
 </td>
 <td>
-<span style="color: #bfdcb0;">【青城留學】</span><br>
-放棄成為大俠的夢想，遁入青城，千朝習道，忘棄紅塵。
+<span style="color: #bfdcb0;">【青城留學】</span>
+<span style="color: Gray;">【離開唐門】</span><br>
+遁入青城，千朝習道，忘棄紅塵。
 </td>
 </tr>
 <tr>
@@ -315,10 +316,9 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 <EndIcon no="21">退隱江湖</EndIcon>
 </td>
 <td>
-<span style="color: Gray;">【離開唐門】</span><br>
+<span style="color: Gray;">【離開唐門】</span>
 <span style="color: #FF1493;">【破廟線】</span><br>
-不留學，負氣離開唐門，送小師妹(或加上葉雲裳)回唐門後，依然選擇永遠離開唐門，退隱江湖。<br>
-<MarkdownWrapper>[破廟密謀](/event/simple/2-08-2-破廟密謀)</MarkdownWrapper>事件中，選擇跑路、戰勝、道德≥40。<br>
+封劍退隱，一生不再與人動武，活到天命之年。
 </td>
 </tr>
 <tr>
@@ -369,7 +369,12 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 <EndIcon no="25">退隱江湖</EndIcon>
 </td>
 <td>
-<span style="color: #006F86;">【遣散唐門】</span><br>
+<span style="color: #006F86;">【遣散唐門】</span>
+<span style="color: #E34234;">【唐默鈴】</span>
+<span style="color: #B0DCD5;">【葉雲裳】</span>
+<span style="color: #00BFFF;">【夏侯蘭】</span>
+<span style="color: White;">【龍湘】</span>
+<span style="color: #FF1493;">【結緣】</span><br>
 <MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>，退隱江湖。
 </td>
 </tr>
@@ -381,7 +386,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
         <span style="color: #006F86;">【遣散唐門】</span>
         <span style="color: #FF2D51;">【虞小梅】</span>
         <span style="color: #FF1493;">【結緣】</span><br>
-        與虞小梅結緣的低道德<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>結局。
+        與虞小梅結緣，<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>後不去崆峒的低道德結局。
     </td>
 </tr>
 
@@ -392,7 +397,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
         <span style="color: #006F86;">【遣散唐門】</span>
         <span style="color: #FF2D51;">【虞小梅】</span>
         <span style="color: #FF1493;">【結緣】</span><br>
-        與虞小梅結緣的高道德<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>結局。
+        與虞小梅結緣，<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>後不去崆峒的高道德結局。
     </td>
 </tr>
 
@@ -403,7 +408,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
         <span style="color: #006F86;">【遣散唐門】</span>
         <span style="color: #70AA39;">【郁竹】</span>
         <span style="color: #FF1493;">【結緣】</span><br>
-        與郁竹結緣的低道德<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>結局。
+        與郁竹結緣，<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>後不去崆峒的低道德結局。
     </td>
 </tr>
 
@@ -469,7 +474,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 </td>
 <td>
 <span style="color: Yellow;">【西武林盟】</span><br>
-東西武林教戰，在防守外堡的戰役中全軍覆沒。
+東西武林交戰，在防守外堡的戰役中全軍覆沒。
 </td>
 </tr>
 <tr>
@@ -675,7 +680,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 </td>
 <td>
 <span style="color: Yellow;">【西武林盟】</span><br>
-東西武林盟交戰時敗給南宮深後，被南宮深救出。
+東西武林盟交戰落敗後，經南宮深（或上官隼）安排逃離中原。
 </td>
 </tr>
 <tr>
@@ -746,7 +751,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
     <td>
         <span style="color: #EEE8AA;">【隨四師兄行商】</span>
         <span style="color: #70AA39;">【郁竹】</span><br>
-        曾🚩收留郁竹，且心上人為郁竹，選擇跟隨<MarkdownWrapper>[四師兄離去](/event/simple/3-03-2-四師兄離去)</MarkdownWrapper>
+        追上要回崆峒的郁竹，帶她隨四師兄一同離開唐門，貿易行商。
     </td>
 </tr>
 
@@ -778,7 +783,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
         <span style="color: #FF8C00;">【崆峒爭奪戰】</span>
         <span style="color: #FF2D51;">【虞小梅】</span><br>
         <MarkdownWrapper>[崆峒爭奪戰](/event/simple/3-05-1-崆峒爭奪戰)</MarkdownWrapper>
-        <MarkdownWrapper>[第二次戰虞小梅](/event/simple/3-05-1-崆峒神威-梅線#二戰小梅)</MarkdownWrapper>時，嘴攻🚩喚醒小梅＜4次就獲勝。
+        <MarkdownWrapper>[第二次戰虞小梅](/event/simple/3-05-1-崆峒神威-梅線#再戰小梅)</MarkdownWrapper>時還沒喚醒她就把她打敗，小梅墜崖而去，你從此踏上修仙之路。
     </td>
 </tr>
 
@@ -821,7 +826,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
     <td><EndIcon no="62">新家</EndIcon></td>
     <td>
         <span style="color: #70AA39;">【郁竹】</span><br>
-        曾🚩收留郁竹，且心上人為郁竹，第三年二月郁竹道別時說想嫁給你，選擇精明一點為自己打算。
+        聽郁竹的提議退隱江湖，兩人辭別唐門，在鄉村定居、親手打造新家。
     </td>
 </tr>
 
@@ -832,7 +837,7 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
         <span style="color: #006F86;">【遣散唐門】</span>
         <span style="color: #70AA39;">【郁竹】</span>
         <span style="color: #FF1493;">【結緣】</span><br>
-        與郁竹結緣的高道德<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>結局。
+        與郁竹結緣，<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>後不去崆峒的高道德結局。
     </td>
 </tr>
 
@@ -875,4 +880,4 @@ Demo 版結局，唐門滅派前夕選擇跟普通女弟子下山延續唐門薪
 ## 備註
 
 -   資料來源：巴哈姆特－[【攻略】v1.05 生死簿汗青書整理(有雷)](https://forum.gamer.com.tw/C.php?bsn=73317&snA=3647&tnum=3&subbsn=3)
--   滅門線結局，結緣優先度(v1.0.3201.1)：<Girl0Icon>唐默鈴</Girl0Icon>＞<Girl2Icon>葉雲裳</Girl2Icon>＞<Girl4Icon>上官螢</Girl4Icon>＞<Girl3Icon>虞小梅</Girl3Icon>＞<Girl6Icon>郁竹</Girl6Icon>＞<Girl7Icon>魏菊</Girl7Icon>＞<Girl5Icon>夏侯蘭</Girl5Icon>＞<Girl8Icon>龍湘</Girl8Icon>
+-   唐門覆滅（36～46）的結局條件與結緣優先順序見[〈唐門圍攻戰〉](/event/detailed_description/4-01-2-唐門圍攻戰#結局判斷)。

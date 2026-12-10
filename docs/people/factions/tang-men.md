@@ -315,7 +315,24 @@ tags:
 
 <div style="display: flex; flex-wrap: wrap;">
     <div>
-        <img src="/images/collab/mintty_candy/photo_07.webp" alt="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供）" title="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供）" style="width:200px; margin:5px"/>
+        <img src="/images/collab/mintty_candy/photo_07.webp" alt="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
+</div>
+
+唐門大院模型（模型製作：KH model studio）
+
+<div style="display: flex; flex-wrap: wrap;">
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_10.webp" alt="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_11.webp" alt="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_15.webp" alt="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_14.webp" alt="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
     </div>
 </div>
 

@@ -19,7 +19,7 @@ tags:
     
 <tr>
   <td style="text-align: center">
-      變心夢
+      <MarkdownWrapper>[變心夢](/event/simple/0-0-0-變心夢)</MarkdownWrapper>
   </td>
   <td style="text-align: center">
       三師兄閒聊
@@ -766,7 +766,11 @@ tags:
 		</tr>
 		<tr>
 			<td>七月</td>
-			<td></td>
+			<td>
+                <MarkdownWrapper>
+				[金烏掌崆峒](/event/simple/3-07-1-金烏掌崆峒)<br>
+				</MarkdownWrapper>
+            </td>
 			<td>
 				<MarkdownWrapper>
 				[唐門例會](/event/simple/1-07-1-唐門例會)<br>
@@ -991,8 +995,10 @@ tags:
     </MarkdownWrapper>
   </td>
   <td colspan = 2 style="text-align: center">
-    丐幫回音<br>
-    峨嵋回音<br>
+    <MarkdownWrapper>
+      [丐幫回音](/event/simple/4-01-2-丐幫回音)<br>
+      [峨嵋回音](/event/simple/4-01-2-峨嵋回音)<br>
+    </MarkdownWrapper>
   </td>
 </tr>
 <tr>
@@ -1002,9 +1008,9 @@ tags:
   <td style="text-align: center">-</td>
   <td colspan = 2 style="text-align: center">
       <MarkdownWrapper>
-          青城回音<br>
-          中小門派回音<br>
-          崆峒回音<br>
+          [青城回音](/event/simple/4-01-3-青城回音)<br>
+          [中小門派回音](/event/simple/4-01-3-中小門派回音)<br>
+          [崆峒回音](/event/simple/4-01-3-崆峒回音)<br>
           [龍湘結緣](/event/simple/3-12-3-龍湘結緣)<br>
           [飛石來訪](/event/simple/3-12-3-飛石來訪)<br>
       </MarkdownWrapper>
