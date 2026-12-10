@@ -743,7 +743,7 @@ text: '六大派好感',
 		<td>-</td>
 		<td>基礎: 30</td>
 		<td>
-            • <MarkdownWrapper>[《玄燭心經》](/system/books/book_7011)</MarkdownWrapper>修練完畢<br>
+            • <MarkdownWrapper>[《玄燭心經》](/system/books/book_7011)</MarkdownWrapper>等級≥1<br>
             • 陰陽＜40<br>
             • 虞小梅在唐門(需🚩<MarkdownWrapper>[和虞小梅結緣](/event/pursuit/girl3)</MarkdownWrapper>)<br>
         </td>
@@ -1506,27 +1506,23 @@ text: '六大派好感',
 	<tr>
 		<td>唐家大院</td>
 		<td>練功場<br>團練<br>優先</td>
-		<td>小梅切磋</td>
+		<td>團練優先</td>
 		<td>-</td>
 		<td>-</td>
 		<td>
-			👉先不要: 接續團練隨機事件<br>
+			• 設置🚩前往練功場次數+1<br>
+            • 設置🚩練功場團練次數+1<br>
+            • 設置🚩鍛鍊次數+1<br>
             <br>
-            👉好啊: 觸發🆚戰小梅:<br>
-            • 勝: 武學+4、虞小梅好感+1<br>
-            • 負: 若全武學＜120，武學+2。向心+1、心相-15。<br>
+            檢定「🚩<Girl3Icon>虞小梅</Girl3Icon>在唐門，且時間≤第二年十二月下旬」:<br>
+            • 符合時機率50%: 接<MarkdownWrapper>[小梅挑戰](/event/simple/2-10-3-小梅挑戰)</MarkdownWrapper>事件<br>
+            • 不符時，或符合時機率50%: 接練功場團練隨機事件<br>
 		</td>
-		<td>武學+2</td>
+		<td></td>
 		<td>-</td>
-		<td>機率 50%</td>
-		<td>
-            • 最晚第二年十二月下旬<br>
-            • 🚩虞小梅在唐門<br>
-        </td>
-		<td>
-            • 若未觸發此事件，接續團練隨機事件<br>
-            • 初次對戰有對話差分<br>
-        </td>
+		<td></td>
+		<td></td>
+		<td></td>
 	</tr>
     <tr>
 		<td>唐家大院</td>
@@ -1968,7 +1964,7 @@ text: '六大派好感',
 		<td>+30</td>
 		<td>
             • 銀兩+100<br>
-            • 福蘊好感+1、唐惟元好感-1<br>
+            • 福韞好感+1、唐惟元好感-1<br>
         </td>
 		<td>-</td>
 		<td>-</td>
@@ -2710,7 +2706,8 @@ text: '六大派好感',
             <br>
             👉 給你(需銀兩≥10): <br>
             • 道德+1、學問+1、銀兩-10、福韞好感+1<br>
-            • 複合檢定(不符才會接下一個檢定):<br>
+            <br>
+            道德＞40，或選給你: 複合檢定(不符才會接下一個檢定):<br>
             • <MarkdownWrapper>[佛學](/system/skill)</MarkdownWrapper>等級=0，且無秘笈<MarkdownWrapper>[《羅漢拳譜》](/system/books/book_6001)</MarkdownWrapper>: 獲得之<br>
             • 佛學等級≥1，且道德≥60，且無秘笈<MarkdownWrapper>[《金剛腿》](/system/books/book_4001)</MarkdownWrapper>: 獲得之<br>
             • 佛學等級≥2，且道德≥60，且福韞好感≥10，且無秘笈<MarkdownWrapper>[《金鐘罩》](/system/books/book_1030)</MarkdownWrapper>: 獲得之<br>

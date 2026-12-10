@@ -519,7 +519,7 @@ aside: false
 ## 個性
 -  活潑開朗，愛鬧愛笑。
 -  社交能力Lv9。[^2]
--  ~~疑似~~重度病嬌。
+-  ~~疑似~~重度病嬌。[^1]
 -  愛好自由，厭惡被約束。
     -  討厭他人以「為你好」而介入自己，而自己常有意無意以「為你好」而介入他人。
     -  受害者：[[火閃電]]、[[郁竹|小竹]]。
@@ -749,13 +749,13 @@ aside: false
 
 <div style="display: flex; flex-wrap: wrap;">
     <div>
-        <img src="/images/collab/mintty_candy/photo_17.webp" alt="虎之穴〈展你娘親！〉設定圖（感謝薄荷糖果大俠提供）" title="虎之穴〈展你娘親！〉設定圖（感謝薄荷糖果大俠提供）" style="width:200px; margin:5px"/>
+        <img src="/images/collab/mintty_candy/photo_17.webp" alt="虎之穴〈展你娘親！〉設定圖（感謝薄荷糖果大俠提供照片）" title="虎之穴〈展你娘親！〉設定圖（感謝薄荷糖果大俠提供照片）" style="width:200px; margin:5px"/>
     </div>
     <div>
-        <img src="/images/collab/20241220_toranoana/photo_15.webp" alt="虎之穴〈展你娘親！〉設定圖（感謝dbfox大俠提供）" title="虎之穴〈展你娘親！〉設定圖（感謝dbfox大俠提供）" style="width:200px; margin:5px"/>
+        <img src="/images/collab/20241220_toranoana/photo_15.webp" alt="虎之穴〈展你娘親！〉設定圖（感謝dbfox大俠提供照片）" title="虎之穴〈展你娘親！〉設定圖（感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
     </div>
     <div>
-        <img src="/images/collab/mintty_candy/photo_05.webp" alt="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供）" title="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供）" style="width:200px; margin:5px"/>
+        <img src="/images/collab/mintty_candy/photo_05.webp" alt="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供照片）" style="width:200px; margin:5px"/>
     </div>
 </div>
 
