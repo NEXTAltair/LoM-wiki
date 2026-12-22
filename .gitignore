@@ -35,3 +35,4 @@ skills-lock.json
 .codex/
 tmp/
 docs/public/pagefind
+/.agents/*
