@@ -20,11 +20,14 @@ tags:
     </tr>
     <tr>
         <td id = "唐門醜俠">唐門醜俠</td>
-        <td>無可救藥線起始<br>招親被金烏上人偷襲成功，昏迷數月後獲得</td>
+        <td>
+            <li><MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#參數設定)</MarkdownWrapper></li>
+            <li>招親被金烏上人偷襲成功，昏迷數月後獲得</li>
+        </td>
     </tr>
     <tr>
         <td id = "下作俠">下作俠</td>
-        <td>無可救藥線，打贏與大義分舵的菜市場決戰</td>
+        <td>無可救藥線，打贏<MarkdownWrapper>[與大義分舵的菜市場決戰](/event/simple/3-12-1-Demo決戰市場#和丐幫切磋)</MarkdownWrapper></td>
     </tr>
     <tr>
         <td id = "鬼面郎中">鬼面郎中</td>
