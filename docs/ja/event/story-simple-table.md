@@ -873,6 +873,7 @@ tags:
   <td style="text-align: center">
       <MarkdownWrapper>
           [失魂からの目覚め・Demo版](/ja/event/simple/3-11-1-Demo失魂醒轉)<br>
+          [三師兄との雑談・Demo版](/ja/event/simple/3-11-1-Demo三師兄閒聊)<br>
           [四師兄との雑談・Demo版](/ja/event/simple/3-11-1-Demo四師兄閒聊)<br>
           [雑用の禁止・Demo版](/ja/event/simple/3-11-1-Demo禁止打雜)<br>
           [小師妹を懐かしむ・Demo版](/ja/event/simple/3-11-1-Demo懷念小師妹)<br>
