@@ -326,6 +326,8 @@ aside: false
 > [千灯楼](/ja/people/factions/thousand-lantern-tower)の指示で、[錦香宮](/ja/people/factions/jin-xiang-palace)に潜伏し、<br>
 > [唐門](/ja/people/factions/tang-men)の指示で、[千灯楼](/ja/people/factions/thousand-lantern-tower)に潜伏していた。」
 
+-   この台詞から、千灯楼への潜入は[唐中翎](/ja/people/characters/master)も承知のうえで命じたものだと分かる。
+    -   [唐布衣](/ja/people/characters/brother1)は唐錚が[唐門](/ja/people/factions/tang-men)を裏切ったことをまったく気にしておらず、千灯楼への潜入を事前に知っていたのかもしれない。
 -   [錦香宮](/ja/people/factions/jin-xiang-palace)：
     -   スパイの身分で[錦香宮](/ja/people/factions/jin-xiang-palace)に潜入する際は、女装することは「ない」。~~ちぇっ~~[^1]
     -   錦香宮が風雨山で剣鞘の絹索を焼いて生じた彼岸仙香の毒煙は、[温夫人](/ja/people/characters/special402)が二師兄に暗に手配させたものである。
@@ -337,6 +339,7 @@ aside: false
     -   [袁無憲](/ja/people/characters/special823)とともに新極楽七仙の一人。
         -   [唐布衣](/ja/people/characters/brother1)が[申屠龍](/ja/people/characters/special405)の暗殺に失敗した時、二人で現れて教主を守るふりをしながら、実は暗に大師兄の命を救おうとしていた。
         -   [袁無憲](/ja/people/characters/special823)は、旧極楽七仙の[袁乘風](/ja/people/characters/other11)の子である。
+            -   列伝三の実父と[千灯楼](/ja/people/factions/thousand-lantern-tower)、[李元棄](/ja/people/characters/special213)（極楽左使）のつながりを考えると、唐錚が新極楽七仙に入ったのも血縁によるものかもしれない。
     -   西武林盟ルートの結末では、[唐布衣](/ja/people/characters/brother1)が[無相祖師](/ja/people/characters/special212_2)（無念僧）を不意打ちする。唐錚は毒を盛り、薬が効いたところで[唐布衣](/ja/people/characters/brother1)がとどめを刺す。
 
 :::
@@ -397,7 +400,7 @@ aside: false
 -   好感度が高い場合：
     -   [趙活](/ja/people/characters/player)に大きな期待を寄せる。
         -   門規に縛られて祖宗の真伝を直接授けることはできないため、苦心を惜しまず、毒術・薬理・丹術・自身の経験を融合させ、新たな《薬典》一冊を授ける。<br>この書は[唐門薬典](/ja/system/books/book_8104)を参考にしてはいるが祖伝ではないため門規に縛られず、ただ彼がこの書で勤勉に学び、技が成っても仁心を忘れず、世の人々を救うことを願ってのことである。
-            -   [唐惟元](/ja/people/characters/brother4)が売っている[唐門薬典](/ja/system/books/book_8104)は、二師兄がくれるものと同じ内容である。
+            -   [唐惟元](/ja/people/characters/brother4)が売っている[唐門薬典](/ja/system/books/book_8104)は、二師兄がくれるものと同じ内容である。医術を学びたい弟子に売るよう、二師兄が[唐惟元](/ja/people/characters/brother4)に頼んだのかもしれない。
     -   炉の番を手伝う[趙活](/ja/people/characters/player)に[太平聖恵方](/ja/system/books/book_8106)の綱目を一冊渡すが、省かれた百冊の原典の内容については、二師兄は常識であり[趙活](/ja/people/characters/player)なら当然知っているはずだと考えている。
 
 ## 備考
